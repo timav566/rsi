@@ -5,7 +5,6 @@ from pathlib import Path
 
 from researchgym.task import TaskValidationError, load_task
 
-
 TASK_DIR = Path(__file__).resolve().parents[1] / "tasks" / "smoke_lr"
 
 
@@ -28,4 +27,3 @@ class TaskSpecTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
-

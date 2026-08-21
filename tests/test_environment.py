@@ -9,7 +9,6 @@ from researchgym.environment import BudgetExceededError, ResearchEnvironment
 from researchgym.executor import LocalExecutor
 from researchgym.task import load_task
 
-
 TASK_DIR = Path(__file__).resolve().parents[1] / "tasks" / "smoke_lr"
 
 
@@ -41,4 +40,3 @@ class EnvironmentTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
-

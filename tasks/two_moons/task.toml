@@ -1,0 +1,19 @@
+schema_version = 1
+id = "classification.two-moons-v1"
+title = "Two-moons classifier improvement"
+objective = "Improve hidden two-moons classification accuracy by editing solution.py within six experiments."
+
+[budget]
+max_experiments = 6
+timeout_seconds = 30
+
+[experiment]
+command = [
+  "python",
+  "experiment.py",
+  "--output",
+  "{output_dir}/metrics.json",
+]
+metric_file = "metrics.json"
+primary_metric = "validation_accuracy"
+direction = "maximize"
