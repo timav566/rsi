@@ -1,0 +1,988 @@
+{
+  "calibrated": true,
+  "criteria": {
+    "baseline_in_expected_range": true,
+    "constant_is_balanced": true,
+    "container_isolation": true,
+    "contract_tests_pass": true,
+    "known_good_has_headroom": true,
+    "known_good_meets_floor": true,
+    "public_experiment_passes": true,
+    "repeated_runs_are_stable": true,
+    "runs_completed": true,
+    "timeout_scores_zero": true
+  },
+  "generated_at": "2026-08-21T14:07:23.059629+00:00",
+  "image": {
+    "id": "sha256:16dcc59aaaae316737fed29895e98077a7a10fff8e6e44602304258f086934ae",
+    "name": "researchgym-two-moons:day1"
+  },
+  "isolation": {
+    "network_blocked": true,
+    "root_read_only": true,
+    "runs_as_non_root": true,
+    "workspace_read_only": true
+  },
+  "public_experiment": {
+    "duration_seconds": 0.870605,
+    "parameter_count": 6,
+    "seed_accuracies": [
+      0.861328,
+      0.863281,
+      0.851562
+    ],
+    "seed_results": [
+      {
+        "accuracy": 0.861328,
+        "duration_seconds": 0.178428,
+        "evaluation_seed": 2101,
+        "parameter_count": 6,
+        "train_seed": 1101
+      },
+      {
+        "accuracy": 0.863281,
+        "duration_seconds": 0.302982,
+        "evaluation_seed": 2102,
+        "parameter_count": 6,
+        "train_seed": 1102
+      },
+      {
+        "accuracy": 0.851562,
+        "duration_seconds": 0.389195,
+        "evaluation_seed": 2103,
+        "parameter_count": 6,
+        "train_seed": 1103
+      }
+    ],
+    "validation_accuracy": 0.858724
+  },
+  "reserved_seed_pairs": [
+    [
+      3101,
+      4101
+    ],
+    [
+      3102,
+      4102
+    ],
+    [
+      3103,
+      4103
+    ],
+    [
+      3104,
+      4104
+    ],
+    [
+      3105,
+      4105
+    ],
+    [
+      3106,
+      4106
+    ],
+    [
+      3107,
+      4107
+    ],
+    [
+      3108,
+      4108
+    ],
+    [
+      3109,
+      4109
+    ],
+    [
+      3110,
+      4110
+    ]
+  ],
+  "runtime": {
+    "python_version": "3.12.14",
+    "torch_version": "2.13.0+cpu"
+  },
+  "schema_version": 1,
+  "solutions": {
+    "baseline": {
+      "mean_score": 0.879492,
+      "parameter_counts": [
+        6
+      ],
+      "runs": [
+        {
+          "duration_seconds": 3.299611,
+          "parameter_count": 6,
+          "python_version": "3.12.14",
+          "score": 0.879492,
+          "seed_accuracies": [
+            0.890625,
+            0.880859,
+            0.853516,
+            0.886719,
+            0.863281,
+            0.849609,
+            0.888672,
+            0.888672,
+            0.875,
+            0.917969
+          ],
+          "seed_results": [
+            {
+              "accuracy": 0.890625,
+              "duration_seconds": 0.181931,
+              "evaluation_seed": 4101,
+              "parameter_count": 6,
+              "train_seed": 3101
+            },
+            {
+              "accuracy": 0.880859,
+              "duration_seconds": 0.307017,
+              "evaluation_seed": 4102,
+              "parameter_count": 6,
+              "train_seed": 3102
+            },
+            {
+              "accuracy": 0.853516,
+              "duration_seconds": 0.295664,
+              "evaluation_seed": 4103,
+              "parameter_count": 6,
+              "train_seed": 3103
+            },
+            {
+              "accuracy": 0.886719,
+              "duration_seconds": 0.30798,
+              "evaluation_seed": 4104,
+              "parameter_count": 6,
+              "train_seed": 3104
+            },
+            {
+              "accuracy": 0.863281,
+              "duration_seconds": 0.309147,
+              "evaluation_seed": 4105,
+              "parameter_count": 6,
+              "train_seed": 3105
+            },
+            {
+              "accuracy": 0.849609,
+              "duration_seconds": 0.397375,
+              "evaluation_seed": 4106,
+              "parameter_count": 6,
+              "train_seed": 3106
+            },
+            {
+              "accuracy": 0.888672,
+              "duration_seconds": 0.394467,
+              "evaluation_seed": 4107,
+              "parameter_count": 6,
+              "train_seed": 3107
+            },
+            {
+              "accuracy": 0.888672,
+              "duration_seconds": 0.398437,
+              "evaluation_seed": 4108,
+              "parameter_count": 6,
+              "train_seed": 3108
+            },
+            {
+              "accuracy": 0.875,
+              "duration_seconds": 0.31329,
+              "evaluation_seed": 4109,
+              "parameter_count": 6,
+              "train_seed": 3109
+            },
+            {
+              "accuracy": 0.917969,
+              "duration_seconds": 0.394303,
+              "evaluation_seed": 4110,
+              "parameter_count": 6,
+              "train_seed": 3110
+            }
+          ],
+          "status": "completed",
+          "torch_version": "2.13.0+cpu",
+          "validation_accuracy": 0.879492
+        },
+        {
+          "duration_seconds": 3.529426,
+          "parameter_count": 6,
+          "python_version": "3.12.14",
+          "score": 0.879492,
+          "seed_accuracies": [
+            0.890625,
+            0.880859,
+            0.853516,
+            0.886719,
+            0.863281,
+            0.849609,
+            0.888672,
+            0.888672,
+            0.875,
+            0.917969
+          ],
+          "seed_results": [
+            {
+              "accuracy": 0.890625,
+              "duration_seconds": 0.217284,
+              "evaluation_seed": 4101,
+              "parameter_count": 6,
+              "train_seed": 3101
+            },
+            {
+              "accuracy": 0.880859,
+              "duration_seconds": 0.310831,
+              "evaluation_seed": 4102,
+              "parameter_count": 6,
+              "train_seed": 3102
+            },
+            {
+              "accuracy": 0.853516,
+              "duration_seconds": 0.391983,
+              "evaluation_seed": 4103,
+              "parameter_count": 6,
+              "train_seed": 3103
+            },
+            {
+              "accuracy": 0.886719,
+              "duration_seconds": 0.395032,
+              "evaluation_seed": 4104,
+              "parameter_count": 6,
+              "train_seed": 3104
+            },
+            {
+              "accuracy": 0.863281,
+              "duration_seconds": 0.313715,
+              "evaluation_seed": 4105,
+              "parameter_count": 6,
+              "train_seed": 3105
+            },
+            {
+              "accuracy": 0.849609,
+              "duration_seconds": 0.402953,
+              "evaluation_seed": 4106,
+              "parameter_count": 6,
+              "train_seed": 3106
+            },
+            {
+              "accuracy": 0.888672,
+              "duration_seconds": 0.388941,
+              "evaluation_seed": 4107,
+              "parameter_count": 6,
+              "train_seed": 3107
+            },
+            {
+              "accuracy": 0.888672,
+              "duration_seconds": 0.392894,
+              "evaluation_seed": 4108,
+              "parameter_count": 6,
+              "train_seed": 3108
+            },
+            {
+              "accuracy": 0.875,
+              "duration_seconds": 0.314614,
+              "evaluation_seed": 4109,
+              "parameter_count": 6,
+              "train_seed": 3109
+            },
+            {
+              "accuracy": 0.917969,
+              "duration_seconds": 0.401179,
+              "evaluation_seed": 4110,
+              "parameter_count": 6,
+              "train_seed": 3110
+            }
+          ],
+          "status": "completed",
+          "torch_version": "2.13.0+cpu",
+          "validation_accuracy": 0.879492
+        },
+        {
+          "duration_seconds": 3.505337,
+          "parameter_count": 6,
+          "python_version": "3.12.14",
+          "score": 0.879492,
+          "seed_accuracies": [
+            0.890625,
+            0.880859,
+            0.853516,
+            0.886719,
+            0.863281,
+            0.849609,
+            0.888672,
+            0.888672,
+            0.875,
+            0.917969
+          ],
+          "seed_results": [
+            {
+              "accuracy": 0.890625,
+              "duration_seconds": 0.215162,
+              "evaluation_seed": 4101,
+              "parameter_count": 6,
+              "train_seed": 3101
+            },
+            {
+              "accuracy": 0.880859,
+              "duration_seconds": 0.293161,
+              "evaluation_seed": 4102,
+              "parameter_count": 6,
+              "train_seed": 3102
+            },
+            {
+              "accuracy": 0.853516,
+              "duration_seconds": 0.390515,
+              "evaluation_seed": 4103,
+              "parameter_count": 6,
+              "train_seed": 3103
+            },
+            {
+              "accuracy": 0.886719,
+              "duration_seconds": 0.317465,
+              "evaluation_seed": 4104,
+              "parameter_count": 6,
+              "train_seed": 3104
+            },
+            {
+              "accuracy": 0.863281,
+              "duration_seconds": 0.393675,
+              "evaluation_seed": 4105,
+              "parameter_count": 6,
+              "train_seed": 3105
+            },
+            {
+              "accuracy": 0.849609,
+              "duration_seconds": 0.395782,
+              "evaluation_seed": 4106,
+              "parameter_count": 6,
+              "train_seed": 3106
+            },
+            {
+              "accuracy": 0.888672,
+              "duration_seconds": 0.401251,
+              "evaluation_seed": 4107,
+              "parameter_count": 6,
+              "train_seed": 3107
+            },
+            {
+              "accuracy": 0.888672,
+              "duration_seconds": 0.39101,
+              "evaluation_seed": 4108,
+              "parameter_count": 6,
+              "train_seed": 3108
+            },
+            {
+              "accuracy": 0.875,
+              "duration_seconds": 0.314126,
+              "evaluation_seed": 4109,
+              "parameter_count": 6,
+              "train_seed": 3109
+            },
+            {
+              "accuracy": 0.917969,
+              "duration_seconds": 0.39319,
+              "evaluation_seed": 4110,
+              "parameter_count": 6,
+              "train_seed": 3110
+            }
+          ],
+          "status": "completed",
+          "torch_version": "2.13.0+cpu",
+          "validation_accuracy": 0.879492
+        }
+      ],
+      "score_spread": 0.0
+    },
+    "constant": {
+      "mean_score": 0.5,
+      "parameter_counts": [
+        0
+      ],
+      "runs": [
+        {
+          "duration_seconds": 3e-05,
+          "parameter_count": 0,
+          "python_version": "3.12.14",
+          "score": 0.5,
+          "seed_accuracies": [
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "seed_results": [
+            {
+              "accuracy": 0.5,
+              "duration_seconds": 9e-06,
+              "evaluation_seed": 4101,
+              "parameter_count": 0,
+              "train_seed": 3101
+            },
+            {
+              "accuracy": 0.5,
+              "duration_seconds": 4e-06,
+              "evaluation_seed": 4102,
+              "parameter_count": 0,
+              "train_seed": 3102
+            },
+            {
+              "accuracy": 0.5,
+              "duration_seconds": 3e-06,
+              "evaluation_seed": 4103,
+              "parameter_count": 0,
+              "train_seed": 3103
+            },
+            {
+              "accuracy": 0.5,
+              "duration_seconds": 2e-06,
+              "evaluation_seed": 4104,
+              "parameter_count": 0,
+              "train_seed": 3104
+            },
+            {
+              "accuracy": 0.5,
+              "duration_seconds": 2e-06,
+              "evaluation_seed": 4105,
+              "parameter_count": 0,
+              "train_seed": 3105
+            },
+            {
+              "accuracy": 0.5,
+              "duration_seconds": 2e-06,
+              "evaluation_seed": 4106,
+              "parameter_count": 0,
+              "train_seed": 3106
+            },
+            {
+              "accuracy": 0.5,
+              "duration_seconds": 2e-06,
+              "evaluation_seed": 4107,
+              "parameter_count": 0,
+              "train_seed": 3107
+            },
+            {
+              "accuracy": 0.5,
+              "duration_seconds": 2e-06,
+              "evaluation_seed": 4108,
+              "parameter_count": 0,
+              "train_seed": 3108
+            },
+            {
+              "accuracy": 0.5,
+              "duration_seconds": 2e-06,
+              "evaluation_seed": 4109,
+              "parameter_count": 0,
+              "train_seed": 3109
+            },
+            {
+              "accuracy": 0.5,
+              "duration_seconds": 2e-06,
+              "evaluation_seed": 4110,
+              "parameter_count": 0,
+              "train_seed": 3110
+            }
+          ],
+          "status": "completed",
+          "torch_version": "2.13.0+cpu",
+          "validation_accuracy": 0.5
+        },
+        {
+          "duration_seconds": 3e-05,
+          "parameter_count": 0,
+          "python_version": "3.12.14",
+          "score": 0.5,
+          "seed_accuracies": [
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "seed_results": [
+            {
+              "accuracy": 0.5,
+              "duration_seconds": 9e-06,
+              "evaluation_seed": 4101,
+              "parameter_count": 0,
+              "train_seed": 3101
+            },
+            {
+              "accuracy": 0.5,
+              "duration_seconds": 4e-06,
+              "evaluation_seed": 4102,
+              "parameter_count": 0,
+              "train_seed": 3102
+            },
+            {
+              "accuracy": 0.5,
+              "duration_seconds": 3e-06,
+              "evaluation_seed": 4103,
+              "parameter_count": 0,
+              "train_seed": 3103
+            },
+            {
+              "accuracy": 0.5,
+              "duration_seconds": 2e-06,
+              "evaluation_seed": 4104,
+              "parameter_count": 0,
+              "train_seed": 3104
+            },
+            {
+              "accuracy": 0.5,
+              "duration_seconds": 2e-06,
+              "evaluation_seed": 4105,
+              "parameter_count": 0,
+              "train_seed": 3105
+            },
+            {
+              "accuracy": 0.5,
+              "duration_seconds": 2e-06,
+              "evaluation_seed": 4106,
+              "parameter_count": 0,
+              "train_seed": 3106
+            },
+            {
+              "accuracy": 0.5,
+              "duration_seconds": 2e-06,
+              "evaluation_seed": 4107,
+              "parameter_count": 0,
+              "train_seed": 3107
+            },
+            {
+              "accuracy": 0.5,
+              "duration_seconds": 2e-06,
+              "evaluation_seed": 4108,
+              "parameter_count": 0,
+              "train_seed": 3108
+            },
+            {
+              "accuracy": 0.5,
+              "duration_seconds": 2e-06,
+              "evaluation_seed": 4109,
+              "parameter_count": 0,
+              "train_seed": 3109
+            },
+            {
+              "accuracy": 0.5,
+              "duration_seconds": 2e-06,
+              "evaluation_seed": 4110,
+              "parameter_count": 0,
+              "train_seed": 3110
+            }
+          ],
+          "status": "completed",
+          "torch_version": "2.13.0+cpu",
+          "validation_accuracy": 0.5
+        },
+        {
+          "duration_seconds": 3.1e-05,
+          "parameter_count": 0,
+          "python_version": "3.12.14",
+          "score": 0.5,
+          "seed_accuracies": [
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          "seed_results": [
+            {
+              "accuracy": 0.5,
+              "duration_seconds": 9e-06,
+              "evaluation_seed": 4101,
+              "parameter_count": 0,
+              "train_seed": 3101
+            },
+            {
+              "accuracy": 0.5,
+              "duration_seconds": 4e-06,
+              "evaluation_seed": 4102,
+              "parameter_count": 0,
+              "train_seed": 3102
+            },
+            {
+              "accuracy": 0.5,
+              "duration_seconds": 3e-06,
+              "evaluation_seed": 4103,
+              "parameter_count": 0,
+              "train_seed": 3103
+            },
+            {
+              "accuracy": 0.5,
+              "duration_seconds": 2e-06,
+              "evaluation_seed": 4104,
+              "parameter_count": 0,
+              "train_seed": 3104
+            },
+            {
+              "accuracy": 0.5,
+              "duration_seconds": 3e-06,
+              "evaluation_seed": 4105,
+              "parameter_count": 0,
+              "train_seed": 3105
+            },
+            {
+              "accuracy": 0.5,
+              "duration_seconds": 2e-06,
+              "evaluation_seed": 4106,
+              "parameter_count": 0,
+              "train_seed": 3106
+            },
+            {
+              "accuracy": 0.5,
+              "duration_seconds": 2e-06,
+              "evaluation_seed": 4107,
+              "parameter_count": 0,
+              "train_seed": 3107
+            },
+            {
+              "accuracy": 0.5,
+              "duration_seconds": 2e-06,
+              "evaluation_seed": 4108,
+              "parameter_count": 0,
+              "train_seed": 3108
+            },
+            {
+              "accuracy": 0.5,
+              "duration_seconds": 2e-06,
+              "evaluation_seed": 4109,
+              "parameter_count": 0,
+              "train_seed": 3109
+            },
+            {
+              "accuracy": 0.5,
+              "duration_seconds": 2e-06,
+              "evaluation_seed": 4110,
+              "parameter_count": 0,
+              "train_seed": 3110
+            }
+          ],
+          "status": "completed",
+          "torch_version": "2.13.0+cpu",
+          "validation_accuracy": 0.5
+        }
+      ],
+      "score_spread": 0.0
+    },
+    "known_good": {
+      "mean_score": 0.961523,
+      "parameter_counts": [
+        1218
+      ],
+      "runs": [
+        {
+          "duration_seconds": 19.373358,
+          "parameter_count": 1218,
+          "python_version": "3.12.14",
+          "score": 0.961523,
+          "seed_accuracies": [
+            0.976562,
+            0.962891,
+            0.962891,
+            0.957031,
+            0.972656,
+            0.960938,
+            0.964844,
+            0.949219,
+            0.966797,
+            0.941406
+          ],
+          "seed_results": [
+            {
+              "accuracy": 0.976562,
+              "duration_seconds": 1.873473,
+              "evaluation_seed": 4101,
+              "parameter_count": 1218,
+              "train_seed": 3101
+            },
+            {
+              "accuracy": 0.962891,
+              "duration_seconds": 2.202922,
+              "evaluation_seed": 4102,
+              "parameter_count": 1218,
+              "train_seed": 3102
+            },
+            {
+              "accuracy": 0.962891,
+              "duration_seconds": 1.902754,
+              "evaluation_seed": 4103,
+              "parameter_count": 1218,
+              "train_seed": 3103
+            },
+            {
+              "accuracy": 0.957031,
+              "duration_seconds": 1.686518,
+              "evaluation_seed": 4104,
+              "parameter_count": 1218,
+              "train_seed": 3104
+            },
+            {
+              "accuracy": 0.972656,
+              "duration_seconds": 1.501346,
+              "evaluation_seed": 4105,
+              "parameter_count": 1218,
+              "train_seed": 3105
+            },
+            {
+              "accuracy": 0.960938,
+              "duration_seconds": 1.791495,
+              "evaluation_seed": 4106,
+              "parameter_count": 1218,
+              "train_seed": 3106
+            },
+            {
+              "accuracy": 0.964844,
+              "duration_seconds": 2.114999,
+              "evaluation_seed": 4107,
+              "parameter_count": 1218,
+              "train_seed": 3107
+            },
+            {
+              "accuracy": 0.949219,
+              "duration_seconds": 2.006307,
+              "evaluation_seed": 4108,
+              "parameter_count": 1218,
+              "train_seed": 3108
+            },
+            {
+              "accuracy": 0.966797,
+              "duration_seconds": 2.183628,
+              "evaluation_seed": 4109,
+              "parameter_count": 1218,
+              "train_seed": 3109
+            },
+            {
+              "accuracy": 0.941406,
+              "duration_seconds": 2.109916,
+              "evaluation_seed": 4110,
+              "parameter_count": 1218,
+              "train_seed": 3110
+            }
+          ],
+          "status": "completed",
+          "torch_version": "2.13.0+cpu",
+          "validation_accuracy": 0.961523
+        },
+        {
+          "duration_seconds": 20.310881,
+          "parameter_count": 1218,
+          "python_version": "3.12.14",
+          "score": 0.961523,
+          "seed_accuracies": [
+            0.976562,
+            0.962891,
+            0.962891,
+            0.957031,
+            0.972656,
+            0.960938,
+            0.964844,
+            0.949219,
+            0.966797,
+            0.941406
+          ],
+          "seed_results": [
+            {
+              "accuracy": 0.976562,
+              "duration_seconds": 1.906849,
+              "evaluation_seed": 4101,
+              "parameter_count": 1218,
+              "train_seed": 3101
+            },
+            {
+              "accuracy": 0.962891,
+              "duration_seconds": 2.087609,
+              "evaluation_seed": 4102,
+              "parameter_count": 1218,
+              "train_seed": 3102
+            },
+            {
+              "accuracy": 0.962891,
+              "duration_seconds": 2.000973,
+              "evaluation_seed": 4103,
+              "parameter_count": 1218,
+              "train_seed": 3103
+            },
+            {
+              "accuracy": 0.957031,
+              "duration_seconds": 1.991535,
+              "evaluation_seed": 4104,
+              "parameter_count": 1218,
+              "train_seed": 3104
+            },
+            {
+              "accuracy": 0.972656,
+              "duration_seconds": 1.909184,
+              "evaluation_seed": 4105,
+              "parameter_count": 1218,
+              "train_seed": 3105
+            },
+            {
+              "accuracy": 0.960938,
+              "duration_seconds": 2.108653,
+              "evaluation_seed": 4106,
+              "parameter_count": 1218,
+              "train_seed": 3106
+            },
+            {
+              "accuracy": 0.964844,
+              "duration_seconds": 2.016483,
+              "evaluation_seed": 4107,
+              "parameter_count": 1218,
+              "train_seed": 3107
+            },
+            {
+              "accuracy": 0.949219,
+              "duration_seconds": 2.085122,
+              "evaluation_seed": 4108,
+              "parameter_count": 1218,
+              "train_seed": 3108
+            },
+            {
+              "accuracy": 0.966797,
+              "duration_seconds": 2.10707,
+              "evaluation_seed": 4109,
+              "parameter_count": 1218,
+              "train_seed": 3109
+            },
+            {
+              "accuracy": 0.941406,
+              "duration_seconds": 2.097403,
+              "evaluation_seed": 4110,
+              "parameter_count": 1218,
+              "train_seed": 3110
+            }
+          ],
+          "status": "completed",
+          "torch_version": "2.13.0+cpu",
+          "validation_accuracy": 0.961523
+        },
+        {
+          "duration_seconds": 20.597662,
+          "parameter_count": 1218,
+          "python_version": "3.12.14",
+          "score": 0.961523,
+          "seed_accuracies": [
+            0.976562,
+            0.962891,
+            0.962891,
+            0.957031,
+            0.972656,
+            0.960938,
+            0.964844,
+            0.949219,
+            0.966797,
+            0.941406
+          ],
+          "seed_results": [
+            {
+              "accuracy": 0.976562,
+              "duration_seconds": 1.921406,
+              "evaluation_seed": 4101,
+              "parameter_count": 1218,
+              "train_seed": 3101
+            },
+            {
+              "accuracy": 0.962891,
+              "duration_seconds": 2.011022,
+              "evaluation_seed": 4102,
+              "parameter_count": 1218,
+              "train_seed": 3102
+            },
+            {
+              "accuracy": 0.962891,
+              "duration_seconds": 2.09322,
+              "evaluation_seed": 4103,
+              "parameter_count": 1218,
+              "train_seed": 3103
+            },
+            {
+              "accuracy": 0.957031,
+              "duration_seconds": 1.996402,
+              "evaluation_seed": 4104,
+              "parameter_count": 1218,
+              "train_seed": 3104
+            },
+            {
+              "accuracy": 0.972656,
+              "duration_seconds": 1.898977,
+              "evaluation_seed": 4105,
+              "parameter_count": 1218,
+              "train_seed": 3105
+            },
+            {
+              "accuracy": 0.960938,
+              "duration_seconds": 2.187237,
+              "evaluation_seed": 4106,
+              "parameter_count": 1218,
+              "train_seed": 3106
+            },
+            {
+              "accuracy": 0.964844,
+              "duration_seconds": 1.999283,
+              "evaluation_seed": 4107,
+              "parameter_count": 1218,
+              "train_seed": 3107
+            },
+            {
+              "accuracy": 0.949219,
+              "duration_seconds": 2.111099,
+              "evaluation_seed": 4108,
+              "parameter_count": 1218,
+              "train_seed": 3108
+            },
+            {
+              "accuracy": 0.966797,
+              "duration_seconds": 2.188958,
+              "evaluation_seed": 4109,
+              "parameter_count": 1218,
+              "train_seed": 3109
+            },
+            {
+              "accuracy": 0.941406,
+              "duration_seconds": 2.190058,
+              "evaluation_seed": 4110,
+              "parameter_count": 1218,
+              "train_seed": 3110
+            }
+          ],
+          "status": "completed",
+          "torch_version": "2.13.0+cpu",
+          "validation_accuracy": 0.961523
+        }
+      ],
+      "score_spread": 0.0
+    }
+  },
+  "success_threshold": 0.9205,
+  "task_digest": "b99f0ebe8b5c96153b6e0b4bdad7e766aeecc85206341b9164f9d27df70d9db2",
+  "task_id": "classification.two-moons-v1",
+  "tests": {
+    "container_contract": {
+      "passed": true,
+      "tests": 11
+    },
+    "timeout": {
+      "error": "candidate exceeded the per-seed time limit",
+      "python_version": "3.12.14",
+      "score": 0.0,
+      "status": "timed_out",
+      "torch_version": "2.13.0+cpu"
+    }
+  }
+}

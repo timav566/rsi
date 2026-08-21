@@ -1,4 +1,4 @@
-.PHONY: bootstrap test lint check smoke modal-setup modal-smoke modal-qwen-smoke
+.PHONY: bootstrap test lint check smoke two-moons-calibrate modal-setup modal-smoke modal-qwen-smoke
 
 bootstrap:
 	python3 -m venv .venv
@@ -18,6 +18,9 @@ smoke:
 	PYTHONPATH=src python3 -m researchgym.cli run tasks/smoke_lr \
 		--param learning_rate=0.03 --param seed=7
 
+two-moons-calibrate:
+	PYTHONPATH=src python3 -m benchmarks.two_moons.calibrate
+
 modal-setup:
 	.venv/bin/python -m modal setup
 
@@ -26,4 +29,3 @@ modal-smoke:
 
 modal-qwen-smoke:
 	.venv/bin/python -m modal run -m infra.modal.qwen_smoke
-

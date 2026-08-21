@@ -33,6 +33,20 @@ make test
 make smoke
 ```
 
+## First research task
+
+`tasks/two_moons` is the first code-edit benchmark candidate. Its PyTorch runtime is
+kept out of the core environment and runs in a hardened, CPU-only Docker image. Build
+the image, exercise its isolation and contract probes, and reproduce the Day 1
+calibration report with:
+
+```bash
+make two-moons-calibrate
+```
+
+The command is opt-in because it requires Docker and downloads the pinned CPU wheel
+on the first build. It is not part of CI.
+
 ## CLI
 
 ```bash
@@ -71,7 +85,9 @@ not part of CI.
 ```text
 src/researchgym/        task schema, environment API, local executor, CLI
 tasks/                  versioned executable task fixtures
+benchmarks/             author-owned calibration harnesses and reference solutions
 infra/modal/            optional Modal Sandbox and Qwen smoke apps
+infra/docker/           task-specific local sandbox images
 configs/                model and training configuration
 docs/                   architecture decisions and deferred GCP setup
 tests/                  local contract tests
