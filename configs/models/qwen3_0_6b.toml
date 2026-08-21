@@ -1,0 +1,6 @@
+model_id = "Qwen/Qwen3-0.6B"
+revision = "main"
+torch_dtype = "bfloat16"
+trust_remote_code = false
+max_sequence_length = 4096
+

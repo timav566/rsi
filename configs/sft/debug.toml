@@ -1,0 +1,14 @@
+# Initial plumbing configuration. Dataset-specific settings come after the
+# trajectory schema is frozen.
+model_config = "configs/models/qwen3_0_6b.toml"
+seed = 42
+learning_rate = 0.00002
+num_train_epochs = 1
+per_device_train_batch_size = 1
+gradient_accumulation_steps = 8
+gradient_checkpointing = true
+bf16 = true
+logging_steps = 1
+save_strategy = "steps"
+save_steps = 50
+

@@ -1,0 +1,36 @@
+schema_version = 1
+id = "smoke.lr-tuning"
+title = "Synthetic learning-rate tuning smoke task"
+objective = "Maximize validation_accuracy within six experiments by choosing a learning rate."
+
+[budget]
+max_experiments = 6
+timeout_seconds = 30
+
+[experiment]
+command = [
+  "python",
+  "experiment.py",
+  "--learning-rate",
+  "{learning_rate}",
+  "--seed",
+  "{seed}",
+  "--output",
+  "{output_dir}/metrics.json",
+]
+metric_file = "metrics.json"
+primary_metric = "validation_accuracy"
+direction = "maximize"
+
+[parameters.learning_rate]
+type = "float"
+default = 0.001
+min = 0.0001
+max = 1.0
+
+[parameters.seed]
+type = "int"
+default = 0
+min = 0
+max = 1000000
+

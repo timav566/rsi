@@ -1,0 +1,9 @@
+.git
+.github
+.venv
+.researchgym
+__pycache__
+*.pyc
+wandb
+checkpoints
+
